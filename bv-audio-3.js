@@ -1,4 +1,4 @@
-// Bubble Voltage audio data 3/3 — BUILD B20261219-1022
+// Bubble Voltage audio data 3/3 — BUILD B20261219-1834
 // CC0 samples (see in-game SOUND credits) as base64 data URLs,
 // byte-identical to the source mp3s. Loaded by index.html before
 // the game bundle; registers into globalThis.__BV_AUDIO__.
